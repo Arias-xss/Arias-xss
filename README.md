@@ -7,8 +7,8 @@
 
 <p align="center">
   <a href="mailto:kokiarias01@gmail.com">Email</a> •
-  <a href="https://www.linkedin.com/">LinkedIn</a> •
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">GitHub</a>
+  <a href="https://www.linkedin.com/in/arias-xss/">LinkedIn</a> •
+  <a href="https://github.com/Arias-xss">GitHub</a>
 </p>
 
 ---
@@ -52,21 +52,6 @@ Remote learning product with analytics, reporting, and platform evolution.
 
 ### SaaS / Internal Tools
 Custom business systems, operational dashboards, subscription platforms, and integrations.
-
----
-
-## GitHub Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=transparent)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=transparent)
-
----
-
-## Contact
-
-- **Email:** kokiarias01@gmail.com
-- **LinkedIn:** https://www.linkedin.com/
-- **Resume:** Add your resume link here
 
 ---
 
